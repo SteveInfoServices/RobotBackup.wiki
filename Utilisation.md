@@ -2,6 +2,8 @@ Welcome to the RobotBackup wiki!
 
 Lancer l'utililitaire sur le bureau ou autre.
 
+![RobotBackup](http://steveinfoservices.free.fr/robot/robot.png)
+
 
 
 1) "**Folder Backup**" Indiquer le lettre de votre Clé USB
